@@ -16,8 +16,8 @@ SRC = ROOT / "build_cache" / "tinyasr-source"
 OUT = ROOT / "build_cache" / "tinyasr"
 DLL = OUT / "tinyasr.dll"
 REPO = "https://github.com/dkaraush/tinyasr.git"
-# Reviewed upstream commit (C API v10; do not build floating main).
-COMMIT = "70dc7786290e6481693242ab9f296b6e446576e1"
+# Use upstream main; verify C API version before packaging.
+COMMIT = "main"
 
 
 def run(args, cwd=None):
