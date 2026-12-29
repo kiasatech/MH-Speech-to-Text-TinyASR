@@ -42,7 +42,7 @@ def main():
     # Pin the native runtime to the exact source revision whose C API was checked.
     run(["git", "fetch", "--depth", "1", "origin", COMMIT], cwd=SRC)
     run(["git", "reset", "--hard", "FETCH_HEAD"], cwd=SRC)
-    run(["git", "sparse-checkout", "set", "src", "include", "Cargo.toml", "README.md", "LICENSE"], cwd=SRC)
+    run(["git", "sparse-checkout", "set", "src", "include"], cwd=SRC)
     cargo = SRC / "Cargo.toml"
     text = cargo.read_text(encoding="utf-8")
     if '"cdylib"' not in text:
